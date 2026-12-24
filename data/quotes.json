@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:33:30.192421+00:00",
+  "updatedAt": "2026-12-24T00:12:33.653272+00:00",
   "range": "1y",
   "quotes": [
     {
@@ -8,11 +8,11 @@
       "name": "Petróleo Brasileiro S.A. - Petrobras",
       "currency": "BRL",
       "exchange": "São Paulo",
-      "price": 40.89,
+      "price": 41.04,
       "previousClose": 40.8,
       "dayHigh": 41.21,
       "dayLow": 40.07,
-      "volume": 53611400,
+      "volume": 60495300,
       "fiftyTwoWeekHigh": 59.79,
       "fiftyTwoWeekLow": 29.53,
       "marketTime": "2026-12-23T03:00:00+00:00",
@@ -1007,15 +1007,15 @@
         },
         {
           "date": "2026-12-23",
-          "close": 40.89
+          "close": 41.04
         }
       ],
       "fundamentals": {
-        "marketCap": 558699905024,
-        "trailingPE": 3.7138963,
-        "forwardPE": 2.6300893,
-        "priceToBook": 1.044231,
-        "evToEbitda": 3.066,
+        "marketCap": 560749477888,
+        "trailingPE": 3.7275205,
+        "forwardPE": 2.6397376,
+        "priceToBook": 1.0480617,
+        "evToEbitda": 3.078,
         "eps": 11.01,
         "dividendYield": 0.08810000000000001,
         "beta": -0.188,
@@ -1041,11 +1041,11 @@
       "name": "Vale S.A.",
       "currency": "BRL",
       "exchange": "São Paulo",
-      "price": 55.01,
+      "price": 55.1,
       "previousClose": 54.94,
       "dayHigh": 55.31,
       "dayLow": 54.67,
-      "volume": 6163700,
+      "volume": 8432600,
       "fiftyTwoWeekHigh": 91.62,
       "fiftyTwoWeekLow": 54.19,
       "marketTime": "2026-12-23T03:00:00+00:00",
@@ -2040,15 +2040,15 @@
         },
         {
           "date": "2026-12-23",
-          "close": 55.01
+          "close": 55.1
         }
       ],
       "fundamentals": {
-        "marketCap": 234109550592,
-        "trailingPE": 66.27711,
-        "forwardPE": 5.852417,
-        "priceToBook": 1.2020627,
-        "evToEbitda": 4.606,
+        "marketCap": 234492575744,
+        "trailingPE": 66.385544,
+        "forwardPE": 5.861992,
+        "priceToBook": 1.2040294,
+        "evToEbitda": 4.615,
         "eps": 0.83,
         "dividendYield": 0.0364,
         "beta": 0.739,
@@ -2058,7 +2058,7 @@
         "revenueGrowth": -0.039,
         "debtToEquity": 55.053,
         "totalRevenue": 215830003712,
-        "targetMeanPrice": 80.60458,
+        "targetMeanPrice": 80.58602,
         "recommendation": "buy",
         "analysts": 11,
         "sector": "Basic Materials",
@@ -2074,11 +2074,11 @@
       "name": "Itaú Unibanco Holding S.A.",
       "currency": "BRL",
       "exchange": "São Paulo",
-      "price": 39.17,
+      "price": 39.23,
       "previousClose": 38.86,
       "dayHigh": 39.27,
       "dayLow": 38.75,
-      "volume": 9767300,
+      "volume": 14547900,
       "fiftyTwoWeekHigh": 50.85,
       "fiftyTwoWeekLow": 37.35,
       "marketTime": "2026-12-23T03:00:00+00:00",
@@ -3073,14 +3073,14 @@
         },
         {
           "date": "2026-12-23",
-          "close": 39.17
+          "close": 39.23
         }
       ],
       "fundamentals": {
-        "marketCap": 431732719616,
-        "trailingPE": 9.32619,
-        "forwardPE": 7.916938,
-        "priceToBook": 1.8830824,
+        "marketCap": 432394076160,
+        "trailingPE": 9.340476,
+        "forwardPE": 7.9290648,
+        "priceToBook": 1.8859669,
         "evToEbitda": null,
         "eps": 4.2,
         "dividendYield": 0.005600000000000001,
@@ -3107,11 +3107,11 @@
       "name": "WEG S.A.",
       "currency": "BRL",
       "exchange": "São Paulo",
-      "price": 47.0,
+      "price": 47.09,
       "previousClose": 46.93,
-      "dayHigh": 47.15,
+      "dayHigh": 47.22,
       "dayLow": 46.35,
-      "volume": 3695000,
+      "volume": 5091200,
       "fiftyTwoWeekHigh": 54.53,
       "fiftyTwoWeekLow": 41.15,
       "marketTime": "2026-12-23T03:00:00+00:00",
@@ -4106,15 +4106,15 @@
         },
         {
           "date": "2026-12-23",
-          "close": 47.0
+          "close": 47.09
         }
       ],
       "fundamentals": {
-        "marketCap": 197204000768,
-        "trailingPE": 31.543625,
-        "forwardPE": 25.45618,
-        "priceToBook": 9.882254,
-        "evToEbitda": 22.93,
+        "marketCap": 197581619200,
+        "trailingPE": 31.604027,
+        "forwardPE": 25.504927,
+        "priceToBook": 9.901177,
+        "evToEbitda": 23.008,
         "eps": 1.49,
         "dividendYield": 0.0084,
         "beta": -0.039,
@@ -4143,8 +4143,8 @@
       "price": 14.44,
       "previousClose": 14.5,
       "dayHigh": 14.66,
-      "dayLow": 14.43,
-      "volume": 16431100,
+      "dayLow": 14.42,
+      "volume": 24753200,
       "fiftyTwoWeekHigh": 27.81,
       "fiftyTwoWeekLow": 14.02,
       "marketTime": "2026-12-23T03:00:00+00:00",
