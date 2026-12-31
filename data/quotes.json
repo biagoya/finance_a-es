@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:40:38.577452+00:00",
+  "updatedAt": "2026-12-31T20:29:58.299028+00:00",
   "range": "1y",
   "quotes": [
     {
@@ -1012,12 +1012,12 @@
       ],
       "fundamentals": {
         "marketCap": 571133722624,
-        "trailingPE": 3.72549,
-        "forwardPE": 2.8893342,
+        "trailingPE": 3.7965484,
+        "forwardPE": 2.6886215,
         "priceToBook": 1.0674702,
         "evToEbitda": 3.114,
-        "eps": 11.22,
-        "dividendYield": 0.1152,
+        "eps": 11.01,
+        "dividendYield": 0.1161,
         "beta": -0.188,
         "roe": 0.30236998,
         "profitMargin": 0.23803,
@@ -2050,7 +2050,7 @@
         "priceToBook": 1.1813037,
         "evToEbitda": 4.552,
         "eps": 0.83,
-        "dividendYield": 0.037000000000000005,
+        "dividendYield": 0.037599999999999995,
         "beta": 0.739,
         "roe": 0.00262,
         "profitMargin": 0.010140001,
@@ -2058,7 +2058,7 @@
         "revenueGrowth": -0.039,
         "debtToEquity": 55.053,
         "totalRevenue": 215830003712,
-        "targetMeanPrice": 81.42952,
+        "targetMeanPrice": 81.58652,
         "recommendation": "none",
         "analysts": 11,
         "sector": "Basic Materials",
@@ -5145,7 +5145,7 @@
       "fundamentals": {
         "marketCap": 84606238720,
         "trailingPE": 7.6787567,
-        "forwardPE": 5.6931458,
+        "forwardPE": 5.323792,
         "priceToBook": 0.46448943,
         "evToEbitda": null,
         "eps": 1.93,
