@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:52:57.028748+00:00",
+  "updatedAt": "2027-01-01T20:49:16.391567+00:00",
   "range": "1y",
   "quotes": [
     {
@@ -2058,7 +2058,7 @@
         "revenueGrowth": -0.039,
         "debtToEquity": 55.053,
         "totalRevenue": 215830003712,
-        "targetMeanPrice": 81.58652,
+        "targetMeanPrice": 81.42952,
         "recommendation": "none",
         "analysts": 11,
         "sector": "Basic Materials",
