@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:29:58.299028+00:00",
+  "updatedAt": "2027-01-01T01:52:57.028748+00:00",
   "range": "1y",
   "quotes": [
     {
@@ -3092,7 +3092,7 @@
         "debtToEquity": null,
         "totalRevenue": 147108003840,
         "targetMeanPrice": 46.73077,
-        "recommendation": "buy",
+        "recommendation": "none",
         "analysts": 13,
         "sector": "Financial Services",
         "industry": "Banks - Regional",
@@ -4125,7 +4125,7 @@
         "debtToEquity": 21.278,
         "totalRevenue": 40719466496,
         "targetMeanPrice": 60.6,
-        "recommendation": "strong_buy",
+        "recommendation": "none",
         "analysts": 16,
         "sector": "Industrials",
         "industry": "Electrical Equipment & Parts",
