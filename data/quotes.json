@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:49:16.391567+00:00",
+  "updatedAt": "2027-01-02T01:57:00.939378+00:00",
   "range": "1y",
   "quotes": [
     {
@@ -1012,11 +1012,11 @@
       ],
       "fundamentals": {
         "marketCap": 571133722624,
-        "trailingPE": 3.7965484,
-        "forwardPE": 2.6886215,
+        "trailingPE": 3.72549,
+        "forwardPE": 2.8893342,
         "priceToBook": 1.0674702,
         "evToEbitda": 3.114,
-        "eps": 11.01,
+        "eps": 11.22,
         "dividendYield": 0.1161,
         "beta": -0.188,
         "roe": 0.30236998,
@@ -5145,7 +5145,7 @@
       "fundamentals": {
         "marketCap": 84606238720,
         "trailingPE": 7.6787567,
-        "forwardPE": 5.323792,
+        "forwardPE": 5.6931458,
         "priceToBook": 0.46448943,
         "evToEbitda": null,
         "eps": 1.93,
